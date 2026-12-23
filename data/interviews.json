@@ -1,0 +1,41 @@
+{
+ "note": "Synthetic interviews written for this project (no real people). Topic: how small UK businesses are coping with energy costs.",
+ "interviews": [
+  {"id": "INT01", "role": "Bakery owner, Leeds", "answers": [
+   "Our electricity bill nearly tripled when the fixed contract ended, and the ovens run from four in the morning.",
+   "We raised the price of bread by twenty pence and lost some regular customers, mostly older people.",
+   "I looked at the government support scheme but the paperwork took two evenings and the discount was small.",
+   "If I could get a loan for a heat pump oven I would, but the bank wanted a two year payback.",
+   "Honestly the biggest worry is not knowing what the next contract price will be."]},
+  {"id": "INT02", "role": "Hairdresser, Bristol", "answers": [
+   "Energy is the second biggest cost after rent now, mainly hairdryers and hot water.",
+   "I switched to a cheaper supplier through a broker but the broker fee was hidden in the unit rate.",
+   "We cut opening hours on Mondays because it was not worth heating the salon for three clients.",
+   "Clients understand small price rises, but a big jump and they go to the cheaper place down the road.",
+   "I would like simple advice on which changes actually save money, not a long report."]},
+  {"id": "INT03", "role": "Small manufacturer, Birmingham", "answers": [
+   "We hedge part of our gas through our supplier, which protected us for about a year.",
+   "We installed solar panels on the roof and they cover roughly a fifth of daytime use.",
+   "Passing costs to customers is hard because our contracts are fixed for twelve months.",
+   "Finance for efficiency upgrades exists but the interest rates have made us delay the project.",
+   "We now track energy use per product line, which showed one old machine was wasting a lot."]},
+  {"id": "INT04", "role": "Cafe owner, Glasgow", "answers": [
+   "The standing charge alone is more than I used to pay for the whole bill.",
+   "We stopped opening in the evening because the takings did not cover heating and lighting.",
+   "I applied for a local council grant for LED lighting and it was approved in six weeks.",
+   "Customers notice when the cafe is cold, so cutting heating is not really an option.",
+   "I do not trust energy brokers any more after a bad experience with hidden commission."]},
+  {"id": "INT05", "role": "Independent gym, Manchester", "answers": [
+   "Showers and air conditioning drive our bills, and members expect both.",
+   "We added a small energy surcharge to memberships and explained why, and most members accepted it.",
+   "We are looking at a battery to store cheap overnight power, but the upfront cost is high.",
+   "The government scheme helped for one winter, but planning around temporary support is difficult.",
+   "Uncertainty about future prices makes it hard to sign a long lease on a bigger site."]},
+  {"id": "INT06", "role": "Florist, Cardiff", "answers": [
+   "Our main energy cost is the cold room that keeps flowers fresh.",
+   "I replaced the cold room door seals for under two hundred pounds and the bill dropped noticeably.",
+   "Price rises are risky for us because flowers are a luxury and people cut back first.",
+   "Nobody explained the support schemes to me, I found out from another shop owner.",
+   "A clear comparison of fixed and variable tariffs would have saved me a lot of stress."]}
+ ]
+}
