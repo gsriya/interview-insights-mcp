@@ -1,0 +1,14 @@
+[
+ {"q": "Which businesses raised their prices and how did customers react?", "relevant": ["INT01-2", "INT02-4", "INT05-2"]},
+ {"q": "experiences with energy brokers and hidden fees", "relevant": ["INT02-2", "INT04-5"]},
+ {"q": "Who cut opening hours to save on heating?", "relevant": ["INT02-3", "INT04-2"]},
+ {"q": "views on government support schemes", "relevant": ["INT01-3", "INT05-4", "INT06-4"]},
+ {"q": "solar panels or batteries", "relevant": ["INT03-2", "INT05-3"]},
+ {"q": "cost of borrowing for efficiency investments", "relevant": ["INT01-4", "INT03-4"]},
+ {"q": "uncertainty about future energy prices", "relevant": ["INT01-5", "INT05-5"]},
+ {"q": "cheap fixes that lowered the bill", "relevant": ["INT06-2", "INT04-3"]},
+ {"q": "standing charge", "relevant": ["INT04-1"]},
+ {"q": "monitoring energy use by machine or product", "relevant": ["INT03-5"]},
+ {"q": "hedging gas prices", "relevant": ["INT03-1"]},
+ {"q": "what advice would small firms like to receive", "relevant": ["INT02-5", "INT06-5"]}
+]
